@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.angular/
+/.vs/MKD-Carft-Frontend/FileContentIndex/merges/14aa7068-05db-4dfc-807e-2f1d32454252.vsidx
+/.vs/slnx.sqlite
+/.vs/MKD-Carft-Frontend/FileContentIndex/63630599-0961-4f1f-b2a9-dba2d9ca3092.vsidx
+*.vsidx
