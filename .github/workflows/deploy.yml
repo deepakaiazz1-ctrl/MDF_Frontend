@@ -37,7 +37,7 @@ jobs:
         run: npm ci
 
       - name: Build Angular
-        run: npx ng build --configuration production --base-href "/${{ github.event.repository.name }}/"
+        run:  npx ng build --base-href "/${{ github.event.repository.name }}/"
 
       - name: Disable Jekyll
         run: touch dist/artstore-web/browser/.nojekyll
